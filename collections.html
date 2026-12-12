@@ -6,28 +6,42 @@
   <title>My Photo Diaries</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
+
 <body>
-  <header class="header">
-    <h1>My Travel Photo Diaries</h1>
-    <h2 class="subheading">A visual diary of faraway places, 💌 unexpected adventures, beautiful little moments, and all the stories that make traveling feel like magic.✨</h2>
+  <header class="site-header" aria-label="Site">
+    <a class="site-name" href="collections.html">Purva's Photo Diaries</a>
   </header>
+  <hr class="site-rule">
 
   <main>
+    <div class="header">
+      <h1>My Travel Journal</h1>
+      <h2 class="subheading">A visual diary of faraway places, 💌 unexpected adventures, beautiful little moments, and all the stories that make traveling feel like magic.✨ Click on an album below to explore scenic viewpoints, itenararies and food recs!</h2>
+    </div>
+
     <nav class="collections-list" aria-label="Photo diary collections">
       <a class="collection-link collection-link-featured" href="gallery.html">
         <img class="folder-image" src="images/fullfolder.png" alt="">
+        <span class="folder-tooltip" id="folder-tooltip" role="tooltip" hidden>Click for amazing views!</span>
         <span>Oahu, Hawaii</span>
         <span class="collection-count">7 Images</span>
       </a>
+
+      <a class="collection-link collection-link-pending collection-link-last" href="#" aria-disabled="true">
+        <img class="folder-image" src="images/Folder.png" alt="">
+        <span class="folder-tooltip-next" id="folder-tooltip-next" role="tooltip" hidden>Where should I go next?</span>
+        <span>Adventure awaits..</span>
+      </a>
+
       <a class="collection-link collection-link-pending" href="#" aria-disabled="true">
         <img class="folder-image" src="images/Folder.png" alt="">
         <span>Adventure awaits..</span>
       </a>
-      <a class="collection-link collection-link-pending" href="#" aria-disabled="true">
-        <img class="folder-image" src="images/Folder.png" alt="">
-        <span>Adventure awaits..</span>
-      </a>
+      
     </nav>
   </main>
+  <footer class="site-footer">Photography and design by Purva 2026</footer>
+  <script src="collections.js"></script>
 </body>
 </html>
